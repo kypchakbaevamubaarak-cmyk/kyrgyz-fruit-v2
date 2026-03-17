@@ -1,0 +1,1683 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+
+:root {
+  --fb-9333: rgba(251, 147, 51, 1);
+  --x-575757: rgba(87, 87, 87, 1);
+  --x-2b-2b-2b: rgba(43, 43, 43, 1);
+  --ffffff: rgba(255, 255, 255, 1);
+}
+
+
+.kyrgyz-fruit {
+  position: relative;
+  width: 1440px;
+  height: 4566px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.kyrgyz-fruit .ellipse {
+  left: 165px;
+  width: 1275px;
+  height: 1120px;
+  position: absolute;
+  top: 0;
+}
+
+.kyrgyz-fruit .img {
+  left: 660px;
+  width: 780px;
+  height: 1235px;
+  position: absolute;
+  top: 0;
+}
+
+.kyrgyz-fruit .KYRGYZ-FRUIT {
+  position: absolute;
+  top: 1838px;
+  left: 726px;
+  width: 244px;
+  font-size: 32px;
+  white-space: nowrap;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.kyrgyz-fruit .text-wrapper {
+  font-weight: 900;
+  color: #fb9333;
+}
+
+.kyrgyz-fruit .span {
+  font-weight: 900;
+  color: #000000;
+}
+
+.kyrgyz-fruit .text-wrapper-2 {
+  font-family: "Roboto-Bold", Helvetica;
+  font-weight: 700;
+  color: #585858;
+}
+
+.kyrgyz-fruit .logo-fruit {
+  position: absolute;
+  top: 4320px;
+  left: 106px;
+  width: 246px;
+  height: 36px;
+  display: flex;
+}
+
+.kyrgyz-fruit .div {
+  width: 244px;
+  height: 36px;
+  font-size: 24px;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.kyrgyz-fruit .rectangle {
+  position: absolute;
+  top: 3117px;
+  left: 131px;
+  width: 1170px;
+  height: 550px;
+  background-color: #e9ddc9;
+  border-radius: 50px;
+}
+
+.kyrgyz-fruit .group {
+  position: absolute;
+  top: 3206px;
+  left: 105px;
+  width: 1195px;
+  height: 658px;
+}
+
+.kyrgyz-fruit .p {
+  position: absolute;
+  top: 3222px;
+  left: 306px;
+  width: 827px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #585858;
+  font-size: 46px;
+  text-align: center;
+  letter-spacing: -0.92px;
+  line-height: 64.4px;
+}
+
+.kyrgyz-fruit .text-wrapper-3 {
+  position: absolute;
+  top: 3185px;
+  left: 499px;
+  width: 450px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-4 {
+  position: absolute;
+  top: 3354px;
+  left: 432px;
+  width: 554px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #3a3636;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .group-2 {
+  position: absolute;
+  width: 1127px;
+  height: 218px;
+  top: 4319px;
+  left: 106px;
+}
+
+.kyrgyz-fruit .section {
+  top: 0;
+  left: 992px;
+  width: 137px;
+  height: 24px;
+  position: absolute;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-5 {
+  width: 135.46px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .section-2 {
+  top: 0;
+  left: 3px;
+  width: 894px;
+  height: 190px;
+  flex-direction: column;
+  position: absolute;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-6 {
+  margin-left: 630.4px;
+  width: 107.5px;
+  height: 22px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22px;
+}
+
+.kyrgyz-fruit .address {
+  width: 882.21px;
+  height: 25px;
+  position: relative;
+  margin-top: 26px;
+}
+
+.kyrgyz-fruit .text-wrapper-7 {
+  position: absolute;
+  top: 1px;
+  left: 673px;
+  width: 208px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .communication {
+  position: absolute;
+  top: 0;
+  left: 630px;
+  width: 25px;
+  background-image: url(../img/location-on.svg);
+  height: 24px;
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .primary-color {
+  position: absolute;
+  height: 80.00%;
+  top: 16.00%;
+  left: 0;
+}
+
+.kyrgyz-fruit .email {
+  margin-left: 630.4px;
+  width: 263.45px;
+  height: 25px;
+  margin-top: 44px;
+  display: flex;
+  gap: 16.6px;
+}
+
+.kyrgyz-fruit .communication-email {
+  width: 25.29px;
+  background-image: url(../img/email.svg);
+  height: 24px;
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .kyrgyzfruit-company {
+  margin-top: 1px;
+  width: 219.51px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.kyrgyz-fruit .phone {
+  margin-left: 630.4px;
+  width: 188.54px;
+  height: 25px;
+  margin-top: 23px;
+  display: flex;
+  gap: 16.9px;
+}
+
+.kyrgyz-fruit .communication-call {
+  width: 25.29px;
+  background-image: url(../img/call.svg);
+  height: 24px;
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .text-wrapper-8 {
+  margin-top: 1px;
+  width: 144.38px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .section-3 {
+  top: 1px;
+  left: 319px;
+  width: 77px;
+  height: 217px;
+  flex-direction: column;
+  position: absolute;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-9 {
+  width: 66.4px;
+  height: 22px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22px;
+}
+
+.kyrgyz-fruit .div-wrapper {
+  width: 49.43px;
+  margin-top: 27px;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-10 {
+  width: 47.43px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .email-2 {
+  width: 57.86px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-11 {
+  width: 55.86px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .phone-2 {
+  width: 71.56px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-12 {
+  width: 69.56px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .phone-3 {
+  width: 76.83px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.kyrgyz-fruit .text-wrapper-13 {
+  width: 74.83px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .section-4 {
+  top: 49px;
+  left: 0;
+  width: 204px;
+  height: 169px;
+  flex-direction: column;
+  gap: 41px;
+  position: absolute;
+  display: flex;
+}
+
+.kyrgyz-fruit .element {
+  width: 188.86px;
+  height: 104px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-14 {
+  width: 199.73px;
+  height: 24px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-2b-2b-2b);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.kyrgyz-fruit .group-3 {
+  position: absolute;
+  top: 4379px;
+  left: 1086px;
+  width: 145px;
+  height: 24px;
+}
+
+.kyrgyz-fruit .ar {
+  position: absolute;
+  top: 1070px;
+  left: 941px;
+  width: 374px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .ar-2 {
+  position: absolute;
+  top: 1070px;
+  left: 540px;
+  width: 373px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .group-4 {
+  position: absolute;
+  top: 1070px;
+  left: 137px;
+  width: 1189px;
+  height: 1865px;
+}
+
+.kyrgyz-fruit .ar-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 374px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .text-wrapper-15 {
+  position: absolute;
+  top: 485px;
+  left: 12px;
+  width: 351px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-16 {
+  position: absolute;
+  top: 483px;
+  left: 414px;
+  width: 351px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-17 {
+  position: absolute;
+  top: 483px;
+  left: 826px;
+  width: 351px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-18 {
+  position: absolute;
+  top: 1819px;
+  left: 824px;
+  width: 326px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-19 {
+  position: absolute;
+  top: 1817px;
+  left: 406px;
+  width: 326px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .text-wrapper-20 {
+  position: absolute;
+  top: 1819px;
+  left: 20px;
+  width: 326px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #3a3636;
+  font-size: 20px;
+  letter-spacing: -0.40px;
+  line-height: 36.0px;
+}
+
+.kyrgyz-fruit .frame {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 1601px;
+  left: 149px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .text-wrapper-21 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--ffffff);
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 28.8px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .iconly-light-arrow {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background-image: url(../img/arrow-right.svg);
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .frame-2 {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 1591px;
+  left: 539px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .frame-3 {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 1595px;
+  left: 941px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .frame-4 {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 2933px;
+  left: 961px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .frame-5 {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 2935px;
+  left: 543px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .frame-6 {
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 24px;
+  top: 2935px;
+  left: 157px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .frame-7 {
+  display: flex;
+  width: 700px;
+  height: 80px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 8px 10px 31px;
+  position: absolute;
+  top: 3511px;
+  left: 378px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  overflow: hidden;
+  box-shadow: 0px 8px 20px -30px #966c0014;
+}
+
+.kyrgyz-fruit .frame-8 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.kyrgyz-fruit .text-wrapper-22 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  opacity: 0.7;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--x-575757);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: -0.36px;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .frame-9 {
+  display: flex;
+  width: 170px;
+  height: 64px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 10px 16px;
+  position: relative;
+  margin-top: -2.00px;
+  margin-bottom: -2.00px;
+  background-color: var(--fb-9333);
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .text-wrapper-23 {
+  position: relative;
+  width: fit-content;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--ffffff);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: -0.36px;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .text-wrapper-24 {
+  position: absolute;
+  top: 3716px;
+  left: 630px;
+  width: 196px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.48px;
+  line-height: 43.2px;
+}
+
+.kyrgyz-fruit .element-KYRGYZ-FRUIT {
+  position: absolute;
+  top: 3790px;
+  left: 131px;
+  width: 554px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-25 {
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: -0.05px;
+}
+
+.kyrgyz-fruit .text-wrapper-26 {
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #fb9300;
+  letter-spacing: -0.05px;
+}
+
+.kyrgyz-fruit .text-wrapper-27 {
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  letter-spacing: -0.05px;
+}
+
+.kyrgyz-fruit .text-wrapper-28 {
+  position: absolute;
+  top: 3788px;
+  left: 705px;
+  width: 595px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .div-2 {
+  position: absolute;
+  top: 1887px;
+  left: 726px;
+  width: 707px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 28.5px;
+}
+
+.kyrgyz-fruit .text-wrapper-29 {
+  color: #fb9333;
+}
+
+.kyrgyz-fruit .text-wrapper-30 {
+  color: #363635;
+}
+
+.kyrgyz-fruit .element-ba-a-aa-f {
+  position: absolute;
+  top: 2367px;
+  left: 939px;
+  width: 370px;
+  height: 521px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .d {
+  position: absolute;
+  top: 2368px;
+  left: 536px;
+  width: 370px;
+  height: 521px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .text-wrapper-31 {
+  position: absolute;
+  top: 2262px;
+  left: 648px;
+  width: 144px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.48px;
+  line-height: 43.2px;
+}
+
+.kyrgyz-fruit .element-dec-a-a {
+  position: absolute;
+  top: 2367px;
+  left: 143px;
+  width: 370px;
+  height: 521px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .element-za {
+  position: absolute;
+  top: 1768px;
+  left: 96px;
+  width: 630px;
+  height: 397px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .text-wrapper-32 {
+  position: absolute;
+  top: calc(50.00% + 1836px);
+  left: 246px;
+  width: 198px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-33 {
+  position: absolute;
+  top: calc(50.00% + 1837px);
+  left: 460px;
+  width: 174px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-34 {
+  position: absolute;
+  top: calc(50.00% + 1838px);
+  left: 684px;
+  width: 174px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-35 {
+  position: absolute;
+  top: calc(50.00% + 1843px);
+  left: 896px;
+  width: 144px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .text-wrapper-36 {
+  position: absolute;
+  top: 4126px;
+  left: 1072px;
+  width: 121px;
+  opacity: 0.7;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 25.6px;
+}
+
+.kyrgyz-fruit .group-5 {
+  position: absolute;
+  width: 88px;
+  height: 101px;
+  top: 4021px;
+  left: 300px;
+}
+
+.kyrgyz-fruit .group-6 {
+  position: absolute;
+  width: 88px;
+  height: 101px;
+  top: 4020px;
+  left: 514px;
+}
+
+.kyrgyz-fruit .group-7 {
+  position: absolute;
+  width: 88px;
+  height: 101px;
+  top: 4022px;
+  left: 741px;
+}
+
+.kyrgyz-fruit .group-8 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1740px);
+  left: 64.40%;
+  height: 47px;
+}
+
+.kyrgyz-fruit .vector {
+  position: absolute;
+  width: 100%;
+  top: calc(50.00% - 24px);
+  left: 0;
+  height: 24px;
+}
+
+.kyrgyz-fruit .vector-2 {
+  position: absolute;
+  width: 100%;
+  top: 50.00%;
+  left: 0;
+  height: 24px;
+}
+
+.kyrgyz-fruit .vector-3 {
+  position: absolute;
+  width: 2.04%;
+  top: calc(50.00% + 1788px);
+  left: 63.99%;
+  height: 7px;
+}
+
+.kyrgyz-fruit .group-9 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 88.12%;
+  left: 65.01%;
+}
+
+.kyrgyz-fruit .vector-4 {
+  position: absolute;
+  width: 100%;
+  height: 33.33%;
+  top: 0;
+  left: 0;
+}
+
+.kyrgyz-fruit .vector-5 {
+  position: absolute;
+  width: 100%;
+  top: calc(50.00% + 6px);
+  left: 0;
+  height: 12px;
+}
+
+.kyrgyz-fruit .group-10 {
+  position: absolute;
+  width: 3.87%;
+  top: calc(50.00% + 1737px);
+  left: 66.03%;
+  height: 98px;
+}
+
+.kyrgyz-fruit .vector-wrapper {
+  position: absolute;
+  width: 3.06%;
+  top: calc(50.00% + 1740px);
+  left: 66.44%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  background-image: url(./img/vector-39.svg);
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .vector-6 {
+  margin-top: 35.4px;
+  height: 28.62px;
+  flex: 1;
+}
+
+.kyrgyz-fruit .group-11 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1782px);
+  left: 68.06%;
+  height: 22px;
+  background-image: url(./img/vector-34.svg);
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .vector-7 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1793px);
+  left: 67.05%;
+  height: 12px;
+}
+
+.kyrgyz-fruit .group-12 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1793px);
+  left: 68.07%;
+  height: 4px;
+}
+
+.kyrgyz-fruit .vector-8 {
+  position: absolute;
+  width: 12.89%;
+  top: calc(50.00% + 1px);
+  left: 0;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-9 {
+  position: absolute;
+  width: 43.24%;
+  top: calc(50.00% - 2px);
+  left: 56.76%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-10 {
+  position: absolute;
+  width: 27.86%;
+  top: 50.00%;
+  left: 22.87%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-11 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1771px);
+  left: 67.66%;
+  height: 22px;
+}
+
+.kyrgyz-fruit .group-13 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1784px);
+  left: 68.12%;
+  height: 9px;
+}
+
+.kyrgyz-fruit .vector-12 {
+  position: absolute;
+  width: 13.40%;
+  top: calc(50.00% - 2px);
+  left: 39.16%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-13 {
+  position: absolute;
+  width: 47.42%;
+  top: calc(50.00% - 4px);
+  left: 52.58%;
+  height: 2px;
+}
+
+.kyrgyz-fruit .vector-14 {
+  position: absolute;
+  width: 39.16%;
+  top: calc(50.00% - 1px);
+  left: 0;
+  height: 5px;
+}
+
+.kyrgyz-fruit .group-14 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1754px);
+  left: 67.35%;
+  height: 27px;
+}
+
+.kyrgyz-fruit .vector-15 {
+  position: absolute;
+  width: 83.33%;
+  top: calc(50.00% - 13px);
+  left: 16.67%;
+  height: 17px;
+}
+
+.kyrgyz-fruit .vector-16 {
+  position: absolute;
+  width: 66.67%;
+  top: calc(50.00% + 7px);
+  left: 0;
+  height: 7px;
+}
+
+.kyrgyz-fruit .group-15 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 1740px);
+  left: 69.49%;
+  height: 57px;
+  background-image: url(./img/vector-7.svg);
+  background-size: 100% 100%;
+}
+
+.kyrgyz-fruit .vector-17 {
+  position: absolute;
+  width: 20.42%;
+  top: calc(50.00% + 16px);
+  left: 0;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-18 {
+  position: absolute;
+  width: 14.03%;
+  top: calc(50.00% + 17px);
+  left: 24.52%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-19 {
+  position: absolute;
+  width: 0;
+  top: calc(50.00% + 27px);
+  left: 98.32%;
+  height: 2px;
+}
+
+.kyrgyz-fruit .vector-20 {
+  position: absolute;
+  width: 3.43%;
+  top: calc(50.00% + 25px);
+  left: 93.67%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-21 {
+  position: absolute;
+  width: 5.67%;
+  top: calc(50.00% + 23px);
+  left: 85.85%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-22 {
+  position: absolute;
+  width: 11.72%;
+  top: calc(50.00% + 19px);
+  left: 43.53%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-23 {
+  position: absolute;
+  width: 13.20%;
+  top: calc(50.00% + 20px);
+  left: 59.30%;
+  height: 1px;
+}
+
+.kyrgyz-fruit .vector-24 {
+  position: absolute;
+  width: 10.75%;
+  top: calc(50.00% + 21px);
+  left: 72.63%;
+  height: 2px;
+}
+
+.kyrgyz-fruit .group-16 {
+  position: absolute;
+  width: 6.11%;
+  top: calc(50.00% + 1737px);
+  left: 63.89%;
+  height: 101px;
+}
+
+.kyrgyz-fruit .vector-25 {
+  position: absolute;
+  width: 16.67%;
+  top: calc(50.00% + 34px);
+  left: 43.33%;
+  height: 17px;
+}
+
+.kyrgyz-fruit .vector-26 {
+  position: absolute;
+  width: 16.67%;
+  top: calc(50.00% + 34px);
+  left: 76.67%;
+  height: 17px;
+}
+
+.kyrgyz-fruit .vector-27 {
+  position: absolute;
+  width: 100%;
+  top: calc(50.00% - 50px);
+  left: 0;
+  height: 88px;
+}
+
+.kyrgyz-fruit .group-17 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 89.73%;
+  left: 76.80%;
+}
+
+.kyrgyz-fruit .vector-28 {
+  position: absolute;
+  width: 0;
+  height: 2.53%;
+  top: 97.47%;
+  left: 0;
+}
+
+.kyrgyz-fruit .vector-29 {
+  position: absolute;
+  width: 10.44%;
+  height: 11.45%;
+  top: 55.47%;
+  left: 11.71%;
+}
+
+.kyrgyz-fruit .vector-30 {
+  position: absolute;
+  width: 56.02%;
+  height: 33.52%;
+  top: 0;
+  left: 43.98%;
+}
+
+.kyrgyz-fruit .vector-31 {
+  position: absolute;
+  width: 3.58%;
+  height: 0;
+  top: 88.90%;
+  left: 76.54%;
+}
+
+.kyrgyz-fruit .vector-32 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 88.82%;
+  left: 75.73%;
+}
+
+.kyrgyz-fruit .vector-33 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 89.74%;
+  left: 76.80%;
+}
+
+.kyrgyz-fruit .vector-34 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 89.52%;
+  left: 76.80%;
+}
+
+.kyrgyz-fruit .group-18 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 89.75%;
+  left: 76.80%;
+}
+
+.kyrgyz-fruit .vector-35 {
+  position: absolute;
+  width: 55.29%;
+  height: 50.07%;
+  top: 49.95%;
+  left: 0;
+}
+
+.kyrgyz-fruit .vector-36 {
+  position: absolute;
+  width: 94.69%;
+  height: 45.96%;
+  top: 0;
+  left: 5.36%;
+}
+
+.kyrgyz-fruit .group-19 {
+  position: absolute;
+  width: 3.66%;
+  height: 0;
+  top: 88.90%;
+  left: 77.16%;
+}
+
+.kyrgyz-fruit .vector-37 {
+  position: absolute;
+  width: 85.82%;
+  height: 73.58%;
+  top: 0;
+  left: 14.18%;
+}
+
+.kyrgyz-fruit .vector-38 {
+  position: absolute;
+  width: 20.18%;
+  height: 27.69%;
+  top: 72.31%;
+  left: 19.99%;
+}
+
+.kyrgyz-fruit .vector-39 {
+  position: absolute;
+  width: 20.20%;
+  height: 27.69%;
+  top: 65.38%;
+  left: 9.99%;
+}
+
+.kyrgyz-fruit .vector-40 {
+  position: absolute;
+  width: 20.20%;
+  height: 27.69%;
+  top: 58.45%;
+  left: 0;
+}
+
+.kyrgyz-fruit .vector-41 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 88.82%;
+  left: 80.82%;
+}
+
+.kyrgyz-fruit .vector-42 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 88.23%;
+  left: 77.97%;
+}
+
+.kyrgyz-fruit .vector-43 {
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 89.89%;
+  left: 78.47%;
+}
+
+.kyrgyz-fruit .group-20 {
+  position: absolute;
+  width: 6.11%;
+  height: 2.14%;
+  top: 88.05%;
+  left: 75.62%;
+}
+
+.kyrgyz-fruit .text {
+  position: absolute;
+  top: 312px;
+  left: -1451px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #585858;
+  font-size: 48px;
+  letter-spacing: -0.96px;
+  line-height: 67.2px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .group-21 {
+  position: absolute;
+  top: 229px;
+  left: 848px;
+  width: 137px;
+  height: 137px;
+}
+
+.kyrgyz-fruit .group-22 {
+  position: absolute;
+  top: 453px;
+  left: 496px;
+  width: 204px;
+  height: 180px;
+}
+
+.kyrgyz-fruit .div-3 {
+  position: absolute;
+  top: 388px;
+  left: 55px;
+  width: 820px;
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 56px;
+  letter-spacing: -1.12px;
+  line-height: 72.8px;
+}
+
+.kyrgyz-fruit .text-wrapper-37 {
+  color: #fb9333;
+  letter-spacing: -0.63px;
+}
+
+.kyrgyz-fruit .text-wrapper-38 {
+  color: #565656;
+  letter-spacing: -0.63px;
+}
+
+.kyrgyz-fruit .frame-10 {
+  display: inline-flex;
+  gap: 16px;
+  padding: 16px;
+  top: 257px;
+  left: 68px;
+  background-color: #fff0db;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .text-wrapper-39 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--fb-9333);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 20.8px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .KYRGYZ-FRUIT-2 {
+  position: absolute;
+  top: 60px;
+  left: 68px;
+  font-size: 24px;
+  white-space: nowrap;
+  font-family: "Roboto-Black", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.kyrgyz-fruit .group-23 {
+  position: absolute;
+  top: 832px;
+  left: 68px;
+  width: 89px;
+  height: 61px;
+}
+
+.kyrgyz-fruit .text-wrapper-40 {
+  position: absolute;
+  top: 35px;
+  left: 1px;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #828282;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .text-wrapper-41 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--x-575757);
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 38.4px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .group-24 {
+  position: absolute;
+  top: 832px;
+  left: 203px;
+  width: 91px;
+  height: 61px;
+}
+
+.kyrgyz-fruit .text-wrapper-42 {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  font-family: "Poppins-Medium", Helvetica;
+  font-weight: 500;
+  color: #828282;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .text-wrapper-43 {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--x-575757);
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 38.4px;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .group-25 {
+  position: absolute;
+  top: 832px;
+  left: 340px;
+  width: 82px;
+  height: 61px;
+}
+
+.kyrgyz-fruit .group-26 {
+  position: absolute;
+  top: 27px;
+  left: 810px;
+  width: 597px;
+  height: 782px;
+}
+
+.kyrgyz-fruit .cup {
+  position: absolute;
+  top: 257px;
+  left: 720px;
+  width: 651px;
+  height: 441px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .navbar {
+  display: flex;
+  width: 783px;
+  align-items: flex-start;
+  gap: 56px;
+  padding: 10px;
+  position: absolute;
+  top: 54px;
+  left: 511px;
+}
+
+.kyrgyz-fruit .text-wrapper-44 {
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 700;
+  color: #fb9300;
+  font-size: 16px;
+  line-height: 20.8px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .text-wrapper-45 {
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--x-575757);
+  font-size: 15px;
+  line-height: 19.5px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .text-wrapper-46 {
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--x-575757);
+  font-size: 16px;
+  line-height: 20.8px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.kyrgyz-fruit .element-middle {
+  position: absolute;
+  top: 878px;
+  left: 773px;
+  width: 89px;
+  height: 81px;
+  object-fit: cover;
+}
+
+.kyrgyz-fruit .frame-11 {
+  display: flex;
+  width: 265px;
+  height: 68px;
+  gap: 16px;
+  padding: 24px 32px;
+  top: 918px;
+  left: 550px;
+  background-color: var(--fb-9333);
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 100px;
+}
+
+.kyrgyz-fruit .text-wrapper-47 {
+  position: relative;
+  width: fit-content;
+  margin-top: -6.50px;
+  margin-bottom: -4.50px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--ffffff);
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 31.2px;
+  white-space: nowrap;
+}
